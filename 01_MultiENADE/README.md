@@ -47,6 +47,7 @@ O MultiENADE é o componente do EnadeX que funciona como **motor de descoberta m
 |---|---|
 | `EnadeX - Danilo Fernandes.docx` | "Doc_apresentação": problema, objetivos, os quatro subprojetos, ferramentas, arquitetura, integração, telas e trechos de código |
 | `Bem-vindo.md` | Mesmo conteúdo em Markdown (cofre Obsidian), com as imagens embutidas |
+| `MultiENADE-apresentacao.pdf` | Slides da defesa do TCC (20 slides da trilha principal), exportados em 2026-12-07; gerado por `TCC apresentação/scripts/exportar_pdf.py` |
 
 ### `desenvolvimento/`
 | Arquivo | Descrição |
